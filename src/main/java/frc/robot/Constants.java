@@ -302,7 +302,7 @@ public final class Constants {
     
         public static final Translation3d OFFSET = Translation3d.kZero;
     
-        public static final Angle MIN_ANGLE = Rotations.of(0.0);
+        public static final Angle MIN_ANGLE = Rotations.of(-0.5);
         public static final Angle MAX_ANGLE = Rotations.of(10.0);
         public static final Angle STARTING_ANGLE = Rotations.of(0.0);
         public static final Distance WHEEL_RADIUS = Meters.of(0.5);
@@ -480,9 +480,9 @@ public final class Constants {
         @SuppressWarnings("Immutable")
         @Getter
         public enum Setpoint {
-            STOW(Rotations.of(0)),
-            RAISED(Rotations.of(1.0)),
-            FUNBOB(Rotations.of(.5));        
+            STOW(Rotations.of(-0.275)),
+            RAISED(Rotations.of(0)),
+            FUNBOB(Rotations.of(0.5));        
             
             private final Angle setpoint;
         }
